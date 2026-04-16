@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plano Estratégico G30 - Ideal Car</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: #09090b; /* zinc-950 */
+            color: #e4e4e7; /* zinc-200 */
+        }
+        /* Custom scrollbar for better look */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #18181b; }
+        ::-webkit-scrollbar-thumb { background: #3f3f46; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #f97316; }
+    </style>
+</head>
+<body class="min-h-screen p-4 md:p-8">
+
+    <div class="max-w-7xl mx-auto space-y-6">
+        
+        <!-- Header Section -->
+        <header class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 bg-zinc-900 p-6 rounded-2xl border border-zinc-800 shadow-xl relative overflow-hidden">
+            <!-- Decorative accent -->
+            <div class="absolute top-0 left-0 w-1 h-full bg-orange-500"></div>
+            
+            <div>
+                <div class="flex items-center gap-3 mb-2">
+                    <div class="bg-orange-500 text-black font-black italic px-3 py-1 rounded-md text-xl tracking-tighter">
+                        G30
+                    </div>
+                    <h1 class="text-2xl md:text-3xl font-bold text-white">
+                        Plano de Ação Estratégico
+                    </h1>
+                </div>
+                <div class="flex flex-wrap items-center gap-2 mt-2">
+                    <span class="text-xs font-bold px-3 py-1 bg-zinc-800 text-zinc-300 rounded-full border border-zinc-700 flex items-center gap-1.5">
+                        <i data-lucide="building-2" class="w-3 h-3 text-orange-500"></i>
+                        Ideal Car Multimarcas (27 anos)
+                    </span>
+                    <span class="text-xs font-bold px-3 py-1 bg-zinc-800 text-zinc-300 rounded-full border border-zinc-700 flex items-center gap-1.5">
+                        <i data-lucide="users" class="w-3 h-3 text-orange-500"></i>
+                        Sócios: Danilo, Ana e Gilson
+                    </span>
+                    <span class="text-xs font-bold px-3 py-1 bg-zinc-800 text-zinc-300 rounded-full border border-zinc-700 flex items-center gap-1.5">
+                        <i data-lucide="monitor" class="w-3 h-3 text-orange-500"></i>
+                        CRM: Leads Gênios
+                    </span>
+                    <span class="text-xs font-bold px-3 py-1 bg-orange-500/10 text-orange-500 rounded-full border border-orange-500/20 uppercase tracking-wider flex items-center gap-1.5">
+                        <i data-lucide="rocket" class="w-3 h-3"></i>
+                        Fase: Despertar Digital
+                    </span>
+                </div>
+            </div>
+            
+            <div class="flex gap-3 w-full md:w-auto">
+                <div class="bg-zinc-950 px-4 py-3 rounded-xl border border-zinc-800 flex-1 md:flex-none">
+                    <p class="text-zinc-500 text-xs font-medium uppercase tracking-wider mb-1">Métrica Foco Atual</p>
+                    <p class="text-xl font-bold text-white flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                        Consolidar 14 Vendas/mês
+                    </p>
+                </div>
+            </div>
+        </header>
+
+        <!-- KPI Targets Overview -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="bg-zinc-900 p-5 rounded-xl border border-zinc-800 relative overflow-hidden group">
+                <div class="absolute inset-0 bg-gradient-to-r from-blue-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                <div class="flex justify-between items-start mb-4">
+                    <p class="text-sm font-medium text-zinc-400">Vendas Mês (Média)</p>
+                    <i data-lucide="car" class="w-5 h-5 text-blue-500"></i>
+                </div>
+                <div class="flex items-baseline gap-2">
+                    <h3 class="text-3xl font-black text-white">10</h3>
+                    <span class="text-sm text-zinc-500 line-through">Estoque: 20</span>
+                </div>
+                <p class="text-xs text-blue-400 mt-2 font-medium flex items-center gap-1">
+                    <i data-lucide="target" class="w-3 h-3"></i> Manter pico de Março (14)
+                </p>
+            </div>
+
+            <div class="bg-zinc-900 p-5 rounded-xl border border-zinc-800 relative overflow-hidden group">
+                <div class="absolute inset-0 bg-gradient-to-r from-red-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                <div class="flex justify-between items-start mb-4">
+                    <p class="text-sm font-medium text-zinc-400">Pilar Marketing</p>
+                    <i data-lucide="megaphone" class="w-5 h-5 text-red-500"></i>
+                </div>
+                <div class="flex items-baseline gap-2">
+                    <h3 class="text-3xl font-black text-white">1.1</h3>
+                </div>
+                <p class="text-xs text-red-400 mt-2 font-medium flex items-center gap-1">
+                    <i data-lucide="target" class="w-3 h-3"></i> Otimizar os R$ 1k investidos
+                </p>
+            </div>
+
+            <div class="bg-zinc-900 p-5 rounded-xl border border-zinc-800 relative overflow-hidden group">
+                <div class="absolute inset-0 bg-gradient-to-r from-orange-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                <div class="flex justify-between items-start mb-4">
+                    <p class="text-sm font-medium text-zinc-400">Pilar Comercial</p>
+                    <i data-lucide="trending-up" class="w-5 h-5 text-orange-500"></i>
+                </div>
+                <div class="flex items-baseline gap-2">
+                    <h3 class="text-3xl font-black text-white">6.0</h3>
+                </div>
+                <p class="text-xs text-orange-400 mt-2 font-medium flex items-center gap-1">
+                    <i data-lucide="target" class="w-3 h-3"></i> Novo vendedor em Maio
+                </p>
+            </div>
+
+            <div class="bg-zinc-900 p-5 rounded-xl border border-zinc-800 relative overflow-hidden group">
+                <div class="absolute inset-0 bg-gradient-to-r from-emerald-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                <div class="flex justify-between items-start mb-4">
+                    <p class="text-sm font-medium text-zinc-400">Pilar Operacional</p>
+                    <i data-lucide="wrench" class="w-5 h-5 text-emerald-500"></i>
+                </div>
+                <div class="flex items-baseline gap-2">
+                    <h3 class="text-3xl font-black text-white">8.6</h3>
+                </div>
+                <p class="text-xs text-emerald-400 mt-2 font-medium flex items-center gap-1">
+                    <i data-lucide="check-circle" class="w-3 h-3"></i> Ponto Forte da Loja
+                </p>
+            </div>
+        </div>
+
+        <!-- Main Strategic Pillars -->
+        <div class="grid lg:grid-cols-2 gap-6">
+            
+            <!-- Pillar: Marketing -->
+            <div class="bg-zinc-900 rounded-xl border border-zinc-800 flex flex-col">
+                <div class="p-6 border-b border-zinc-800 bg-red-950/10 rounded-t-xl">
+                    <div class="flex items-center gap-3 mb-2">
+                        <div class="p-2 bg-red-500/20 text-red-500 rounded-lg">
+                            <i data-lucide="smartphone" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h2 class="text-xl font-bold text-white">Transição Digital</h2>
+                            <p class="text-sm text-zinc-400">Responsáveis: Jovem Aprendiz / Danilo</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-zinc-300 mt-4 border-l-2 border-red-500 pl-3">
+                        Objetivo: Digitalizar a tradição de 27 anos. Diminuir a dependência de Webmotors/Mercado Livre e criar máquina própria de tráfego.
+                    </p>
+                </div>
+                
+                <div class="p-6 flex-1 space-y-4">
+                    <!-- Task 1 -->
+                    <div class="bg-zinc-950 p-4 rounded-lg border border-zinc-800 hover:border-red-500/50 transition-colors">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="font-bold text-zinc-100 flex items-center gap-2">
+                                <i data-lucide="graduation-cap" class="w-4 h-4 text-zinc-500"></i>
+                                Trilha de Tráfego Iniciante
+                            </h4>
+                            <span class="px-2 py-1 text-[10px] font-bold uppercase rounded bg-red-500/20 text-red-500 border border-red-500/20">Atrasado (14/04)</span>
+                        </div>
+                        <p class="text-sm text-zinc-400 ml-6">
+                            Assistir conteúdo de tráfego enviado pela CS Beatriz. Obrigatório para Danilo e Jovem Aprendiz.
+                        </p>
+                        <div class="ml-6 mt-3">
+                            <a href="https://g30educacaoautomotiva.curseduca.pro/m/lessons/g30-class-programa-g30?classId=2279" target="_blank" class="inline-flex items-center gap-1.5 text-xs font-bold bg-red-500/10 text-red-400 hover:bg-red-500/20 hover:text-red-300 py-1.5 px-3 rounded-md transition-colors border border-red-500/20 w-fit">
+                                <i data-lucide="play-circle" class="w-3.5 h-3.5"></i>
+                                Acessar Aula de Tráfego
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Task 2 -->
+                    <div class="bg-zinc-950 p-4 rounded-lg border border-zinc-800 hover:border-red-500/50 transition-colors">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="font-bold text-zinc-100 flex items-center gap-2">
+                                <i data-lucide="instagram" class="w-4 h-4 text-zinc-500"></i>
+                                Novo Posicionamento (Instagram)
+                            </h4>
+                            <span class="px-2 py-1 text-[10px] font-bold uppercase rounded bg-blue-500/20 text-blue-400 border border-blue-500/20">Agendado: 22/04 às 14:00</span>
+                        </div>
+                        <p class="text-sm text-zinc-400 ml-6">
+                            Reunião de análise do perfil com a G30. Foco em mostrar os "Bastidores da Preparação" (nota 10) e a credibilidade de mais de duas décadas.
+                        </p>
+                    </div>
+
+                    <!-- Task 3 -->
+                    <div class="bg-zinc-950 p-4 rounded-lg border border-zinc-800 hover:border-red-500/50 transition-colors">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="font-bold text-zinc-100 flex items-center gap-2">
+                                <i data-lucide="mouse-pointer-click" class="w-4 h-4 text-zinc-500"></i>
+                                Otimização de Budget (R$ 1.000)
+                            </h4>
+                            <span class="px-2 py-1 text-[10px] font-bold uppercase rounded bg-zinc-800 text-zinc-400 border border-zinc-700">A Iniciar</span>
+                        </div>
+                        <p class="text-sm text-zinc-400 ml-6">
+                            Estruturar anúncios do Meta Ads para conversão direta no WhatsApp, utilizando IA Gideon para criar copy e segmentação.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pillar: Comercial -->
+            <div class="bg-zinc-900 rounded-xl border border-zinc-800 flex flex-col">
+                <div class="p-6 border-b border-zinc-800 bg-orange-950/10 rounded-t-xl">
+                    <div class="flex items-center gap-3 mb-2">
+                        <div class="p-2 bg-orange-500/20 text-orange-500 rounded-lg">
+                            <i data-lucide="users-2" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h2 class="text-xl font-bold text-white">Organização Comercial</h2>
+                            <p class="text-sm text-zinc-400">Responsáveis: Novo Vendedor / Danilo</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-zinc-300 mt-4 border-l-2 border-orange-500 pl-3">
+                        Objetivo: Usar o CRM Leads Gênios de verdade e preparar o terreno para não perder vendas por oscilação de mercado.
+                    </p>
+                </div>
+                
+                <div class="p-6 flex-1 space-y-4">
+                    <!-- Task 1 -->
+                    <div class="bg-zinc-950 p-4 rounded-lg border border-zinc-800 hover:border-orange-500/50 transition-colors">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="font-bold text-zinc-100 flex items-center gap-2">
+                                <i data-lucide="file-spreadsheet" class="w-4 h-4 text-zinc-500"></i>
+                                Relatório de Sazonalidade
+                            </h4>
+                            <span class="px-2 py-1 text-[10px] font-bold uppercase rounded bg-orange-500/20 text-orange-500 border border-orange-500/20">Ação Danilo</span>
+                        </div>
+                        <p class="text-sm text-zinc-400 ml-6">
+                            Compilar histórico de vendas Jan/Fev/Mar. Entender exatamente por que Março atingiu 14 vendas para replicar o modelo.
+                        </p>
+                    </div>
+
+                    <!-- Task 2 -->
+                    <div class="bg-zinc-950 p-4 rounded-lg border border-zinc-800 hover:border-orange-500/50 transition-colors">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="font-bold text-zinc-100 flex items-center gap-2">
+                                <i data-lucide="phone-call" class="w-4 h-4 text-zinc-500"></i>
+                                Fluxo de Ligações / Follow-up
+                            </h4>
+                            <span class="px-2 py-1 text-[10px] font-bold uppercase rounded bg-zinc-800 text-zinc-400 border border-zinc-700">A Iniciar</span>
+                        </div>
+                        <p class="text-sm text-zinc-400 ml-6">
+                            Corrigir nota 5 no PPL. Parar de ligar apenas sob demanda. Criar planejamento diário de resgate de leads dentro do Leads Gênios.
+                        </p>
+                    </div>
+
+                    <!-- Task 3 -->
+                    <div class="bg-zinc-950 p-4 rounded-lg border border-zinc-800 hover:border-orange-500/50 transition-colors">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="font-bold text-zinc-100 flex items-center gap-2">
+                                <i data-lucide="user-plus" class="w-4 h-4 text-zinc-500"></i>
+                                Onboarding na Plataforma
+                            </h4>
+                            <span class="px-2 py-1 text-[10px] font-bold uppercase rounded bg-emerald-500/20 text-emerald-500 border border-emerald-500/20">Até 04/05</span>
+                        </div>
+                        <p class="text-sm text-zinc-400 ml-6">
+                            Criar e-mails institucionais. Dar acesso de "Tripulante" para Ana e Gilson no financeiro, novo vendedor e aprendiz de MKT.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Roadmap / Timeline -->
+        <div class="bg-zinc-900 p-6 rounded-xl border border-zinc-800">
+            <h2 class="text-lg font-bold mb-6 flex items-center gap-2 text-white">
+                <i data-lucide="list-checks" class="w-5 h-5 text-orange-500"></i>
+                Próximos Passos (Extraído do Kick-off / PPL)
+            </h2>
+            
+            <div class="relative">
+                <!-- Line -->
+                <div class="absolute left-4 md:left-[1.3rem] top-0 bottom-0 w-0.5 bg-zinc-800"></div>
+                
+                <div class="space-y-6 relative">
+                    <!-- Timeline Item 1 -->
+                    <div class="flex gap-4 md:gap-6 items-start">
+                        <div class="w-8 h-8 rounded-full bg-orange-500 flex items-center justify-center shrink-0 z-10 border-4 border-zinc-900">
+                            <i data-lucide="alert-circle" class="w-4 h-4 text-black font-bold"></i>
+                        </div>
+                        <div class="flex-1 bg-zinc-950/50 p-4 rounded-lg border border-zinc-800 border-l-4 border-l-orange-500">
+                            <div class="flex flex-col md:flex-row justify-between md:items-center gap-2 mb-2">
+                                <h4 class="font-bold text-white text-lg">Seu Dever de Casa Urgente</h4>
+                                <span class="text-xs font-mono text-orange-500 bg-orange-500/10 border border-orange-500/20 px-2 py-1 rounded">Imediato</span>
+                            </div>
+                            <ul class="text-sm text-zinc-400 space-y-2 ml-4 list-disc marker:text-zinc-600">
+                                <li>Assistir ao vídeo de Tráfego para Iniciantes.</li>
+                                <li>Enviar Histórico de Vendas Jan/Fev/Mar.</li>
+                                <li>Criar e-mails institucionais e enviar nomes/cargos da equipa para registo.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="flex gap-4 md:gap-6 items-start">
+                        <div class="w-8 h-8 rounded-full bg-zinc-800 flex items-center justify-center shrink-0 z-10 border-4 border-zinc-900 text-zinc-500">
+                            <span class="text-xs font-bold">2</span>
+                        </div>
+                        <div class="flex-1 bg-zinc-950/50 p-4 rounded-lg border border-zinc-800">
+                            <div class="flex flex-col md:flex-row justify-between md:items-center gap-2 mb-2">
+                                <h4 class="font-bold text-white text-lg">Início Operacional da Nova Equipe</h4>
+                                <span class="text-xs font-mono text-zinc-500 bg-zinc-900 px-2 py-1 rounded">04 de Maio</span>
+                            </div>
+                            <p class="text-sm text-zinc-400">Integração do Novo Vendedor e Jovem Aprendiz na metodologia G30. Aplicar o treinamento de aumento consistente de publicações orgânicas.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="flex gap-4 md:gap-6 items-start">
+                        <div class="w-8 h-8 rounded-full bg-blue-500/20 flex items-center justify-center shrink-0 z-10 border-4 border-zinc-900 text-blue-400">
+                            <i data-lucide="calendar" class="w-4 h-4"></i>
+                        </div>
+                        <div class="flex-1 bg-zinc-950/50 p-4 rounded-lg border border-zinc-800 border-l-4 border-l-blue-500/50">
+                            <div class="flex flex-col md:flex-row justify-between md:items-center gap-2 mb-2">
+                                <h4 class="font-bold text-white text-lg">Reunião Análise Instagram</h4>
+                                <span class="text-xs font-mono text-blue-400 bg-blue-500/10 px-2 py-1 rounded border border-blue-500/20">22 de Abril às 14:00</span>
+                            </div>
+                            <p class="text-sm text-zinc-400">Reunião com Especialista G30 para alinhar visual. Obrigatório a presença do novo Jovem Aprendiz de marketing digital.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Insights & Recommendations -->
+        <div class="grid md:grid-cols-2 gap-4">
+            <div class="bg-gradient-to-br from-zinc-900 to-zinc-950 p-5 rounded-xl border border-zinc-800 flex gap-4 items-start">
+                <div class="bg-emerald-500/10 p-3 rounded-lg text-emerald-500 shrink-0">
+                    <i data-lucide="shield-check" class="w-6 h-6"></i>
+                </div>
+                <div>
+                    <h4 class="font-bold text-zinc-100 mb-1">A Força da Ideal Car</h4>
+                    <p class="text-sm text-zinc-400">
+                        Vocês têm 27 anos de história, notas excelentes no Operacional (Preparação = 10) e Financeiro. O desafio agora não é gerir a loja, é <strong class="text-zinc-200">fazer com que o mundo digital veja o quanto vocês são bons.</strong>
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-gradient-to-br from-zinc-900 to-zinc-950 p-5 rounded-xl border border-zinc-800 flex gap-4 items-start">
+                <div class="bg-orange-500/10 p-3 rounded-lg text-orange-500 shrink-0">
+                    <i data-lucide="ticket" class="w-6 h-6"></i>
+                </div>
+                <div>
+                    <h4 class="font-bold text-zinc-100 mb-1">Summit Campinas</h4>
+                    <p class="text-sm text-zinc-400">
+                        Danilo, como você mencionou dificuldade em adaptar-se ao mercado digital, ir ao <strong class="text-orange-400">Summit Campinas</strong> vai abrir a sua mente para as novas tendências e acelerar essa transição. Avalie a sua participação urgente!
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Initialize Lucide Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
